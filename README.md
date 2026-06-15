@@ -60,7 +60,7 @@ This project aims to uncover actionable insights that support strategic planning
 | Data Processing | Python (Pandas, NumPy) |
 | Data Analysis | SQL (PostgreSQL) |
 | Visualization | Power BI |
-| Development Environment | Google Colab, Jupyter Notebook |
+| Development Environment | Google Colab |
 
 ---
 
@@ -195,4 +195,3 @@ Regional-Sales-Analysis/
 
 ---
 
-⭐ If you found this project useful, consider giving it a star.
