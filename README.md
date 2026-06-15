@@ -97,7 +97,6 @@ This project aims to uncover actionable insights that support strategic planning
 ---
 
 
----
 
 ## 🔍 Key Insights
 
@@ -134,7 +133,6 @@ This project aims to uncover actionable insights that support strategic planning
 ---
 
 
----
 
 ## 💡 Business Recommendations
 
@@ -189,9 +187,5 @@ Regional-Sales-Analysis/
 └── requirements.txt
 ```
 
----
 
-
-
----
 
