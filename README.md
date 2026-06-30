@@ -5,7 +5,6 @@
 ![Python](https://img.shields.io/badge/Python-Data%20Analysis-blue)
 ![SQL](https://img.shields.io/badge/SQL-PostgreSQL-green)
 ![Power BI](https://img.shields.io/badge/Visualization-PowerBI-yellow)
-![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
 
 ---
 
@@ -163,29 +162,6 @@ This project aims to uncover actionable insights that support strategic planning
 
 ---
 
-## 📂 Project Structure
-
-```text
-Regional-Sales-Analysis/
-│
-├── data/
-│   ├── sales_data.xlsx
-│   ├── customer_data.xlsx
-│   └── product_data.xlsx
-│
-├── notebooks/
-│   └── Regional_Sales_Analysis.ipynb
-│
-├── dashboard/
-│   └── Regional_Sales_Dashboard.pbix
-│
-├── assets/
-│   └── dashboard_screenshots/
-│
-├── README.md
-│
-└── requirements.txt
-```
 
 
 
